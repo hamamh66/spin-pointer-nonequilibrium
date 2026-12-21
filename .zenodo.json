@@ -1,0 +1,23 @@
+{
+  "upload_type": "software",
+  "title": "Measurement order and super-quantum correlations under quantum nonequilibrium: verification code",
+  "description": "Reproducible verification of closed-form results for an ordered pilot-wave pointer model of two spin measurements: signal-free order witnesses, the power family of rank laws and its CHSH values, trajectory integration and Monte Carlo sampling.",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum nonequilibrium",
+    "pilot-wave theory",
+    "Bell inequalities",
+    "CHSH",
+    "no-signalling",
+    "entanglement"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
+}
