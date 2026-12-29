@@ -1,23 +1,21 @@
 {
-  "upload_type": "software",
-  "title": "Measurement order and super-quantum correlations under quantum nonequilibrium: verification code",
-  "description": "Reproducible verification of closed-form results for an ordered pilot-wave pointer model of two spin measurements: signal-free order witnesses, the power family of rank laws and its CHSH values, trajectory integration and Monte Carlo sampling.",
+  "title": "Measurement order and quantum visibility of angular correlations beyond CHSH tests (verification software)",
+  "description": "Verification software for the ordered spin-pointer model and quantum visibility of signed angular powers. Includes an executed notebook, Python script, simulated results, figures, finite spherical witnesses and independent quadrature checks. The signed-square thresholds are 3π/10 on a circle and 6/7 on the sphere. No empirical data are used.",
   "creators": [
     {
       "name": "Hamam, Habib",
-      "affiliation": "Université de Moncton",
-      "orcid": "0000-0002-5320-1012"
+      "orcid": "0000-0002-5320-1012",
+      "affiliation": "Université de Moncton"
     }
   ],
   "license": "MIT",
+  "upload_type": "software",
+  "version": "1.1.0",
   "keywords": [
-    "quantum nonequilibrium",
-    "pilot-wave theory",
-    "Bell inequalities",
+    "quantum correlations",
     "CHSH",
-    "no-signalling",
-    "entanglement"
-  ],
-  "access_right": "open",
-  "version": "1.0.0"
+    "quantum nonequilibrium",
+    "measurement order",
+    "visibility"
+  ]
 }

@@ -1,25 +1,21 @@
-# Measurement order and super-quantum correlations under quantum nonequilibrium
+# Measurement order and quantum visibility of angular correlations beyond CHSH tests
 
-Reproducible verification code for the article *What coincidences reveal when local statistics stay fixed: measurement order and super-quantum correlations under quantum nonequilibrium*.
+**Habib Hamam · v1.1.0 · MIT** | [Zenodo, all versions](https://doi.org/10.5281/zenodo.25500810)
 
-Two spin-half particles in the singlet state are measured one after the other with idealized one-dimensional pointers. Each pointer follows a deterministic pilot-wave trajectory, and its outcome is fixed by the initial rank of the pointer coordinate inside its packet; quantum equilibrium means uniform ranks. For reflection-symmetric rank laws every local probability equals one half, yet the correlation curve equals 1 − 2F((1 + **a**·**b**)/2), where F is the rank law of the station measured second. A one-parameter family of such laws gives the correlation −sgn(c)|c|^s.
+Verification software for the ordered spin-pointer model and quantum visibility of signed angular powers. Includes an executed notebook, Python script, simulated results, figures, finite spherical witnesses and independent quadrature checks. The signed-square thresholds are 3π/10 on a circle and 6/7 on the sphere. No empirical data are used.
 
-The notebook `Hamam_Spin_Pointers_v4.ipynb` reproduces every number in the article:
+## Running the checks
 
-| Section | Content |
-|---|---|
-| 1 | Closed-form statistics for either order and any pair of rank laws |
-| 2 | Runge–Kutta integration of the guidance equation with Gaussian packets against the rank rule |
-| 3 | Seeded Monte Carlo experiment with standard errors (Table 2) |
-| 4 | No-signalling audit; CHSH values of the power family at standard and optimal settings, coplanar grid search, random non-coplanar search, analytic lower bound (Table 1) |
-| 5 | Order theorem: the coincidence curve images the rank law of the later station; reconstruction from sampled data |
-| 6 | Controls: a local model with unbounded outputs, and the purity of a Gaussian pair |
-| 7 | Figure 1 (`fig_power_family.pdf`) and saved results |
+Install dependencies with python -m pip install -r requirements.txt. The reference outputs are at the repository root.
 
-## Running
+Run Spin_Visibility_AOP.ipynb from top to bottom, or run python verify.py after installing NumPy and Matplotlib. Tested with Python 3.12, NumPy 2.5.5 and Matplotlib 3.11.2. No external data are required. All trials are simulated. The random seed is 20261221. Execution times vary.
 
-Python 3 with the standard library; matplotlib is needed only for the figure (`pip install -r requirements.txt`). Open the notebook in Jupyter or Google Colab and run all cells; the full run takes about one minute. On Colab with Google Drive mounted, results are saved to `MyDrive/Outputs/Spin_Pointers/`; otherwise to `spin_pointers_results/` in the working folder.
+Outputs are written to spin_pointers_results in the current directory, or Outputs/Spin_Pointers under a mounted Colab MyDrive. Use a fresh folder to keep the supplied results unchanged.
+* Table 1 and Figure 1 use the power family search in part 4. Table 2 uses part 3.
+* Part 8 generates Table 3 values, visibility.pdf and order.pdf, and writes visibility.json. The last column in Table 3 equals 0.90 divided by the grid bound.
+* sphere12.npz holds axes (288 rows), normalized weights, the polar witness and the degree-11 cutoff witness. Form the weighted sign-reversed matrix with sqrt(weights[i] weights[j]) times -E[i,j] and sum its entrywise product with the selected witness. A score above 1 excludes the quantum table in exact data. Fix the witness before observations.
+* Part 9 independently integrates the two conditional rank laws and checks the odd harmonic coefficients through degree 19.
 
-## Citation
+## Earlier release
 
-See `CITATION.cff`. Licensed under the MIT License.
+The original Hamam_Spin_Pointers_v4.ipynb remains available for the [v1.0.0 calculations](https://doi.org/10.5281/zenodo.25500811). Use Spin_Visibility_AOP.ipynb for all current results.
